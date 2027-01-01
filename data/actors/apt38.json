@@ -136,10 +136,6 @@
   "mention_count_30d": 0,
   "mention_history": [
     {
-      "month": "2026-06",
-      "count": 36
-    },
-    {
       "month": "2026-07",
       "count": 32
     },
@@ -157,6 +153,10 @@
     },
     {
       "month": "2026-11",
+      "count": 0
+    },
+    {
+      "month": "2026-12",
       "count": 0
     }
   ]
